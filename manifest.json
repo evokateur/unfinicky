@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Unfinicky",
+  "version": "0.1.0",
+  "description": "Open external links from web app windows through Finicky on macOS.",
+  "content_scripts": [
+    {
+      "matches": ["https://*/*", "http://*/*"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}

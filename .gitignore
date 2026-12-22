@@ -1,0 +1,7 @@
+# macOS
+.DS_Store
+
+# Packed extensions and private signing keys
+*.crx
+*.pem
+*.zip
