@@ -1,6 +1,6 @@
 # Unfinicky
 
-A Chromium extension ginned up to uncouple PWAs from the browser that created them.
+A Chromium extension that uncouples PWAs from the browser that created them.
 
 It sends ordinary clicks on external HTTP and HTTPS links in installed PWA windows to [Finicky](https://github.com/johnste/finicky) on macOS.  [Internal links](./content.js), modified clicks, and regular browser tabs[^2] keep their usual behavior.
 
